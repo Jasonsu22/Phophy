@@ -160,5 +160,5 @@ The design, cost reasoning and build phases are in [PLAN.md](PLAN.md); the propo
 - [x] Library, search, collections, assistant, lecture notes
 - [x] Photo descriptions on the device, Chinese search, AI photo editing
 - [ ] Sentence vectors of the text in photos, inside the app (E4)
-- [ ] Indexing in the background while charging
+- [x] Indexing in the background while charging
 - [ ] Assistant and cost measured on cloud models (E7, E11)
